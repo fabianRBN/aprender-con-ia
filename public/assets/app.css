@@ -1,0 +1,105 @@
+
+#aprender-app{--ae-bg:light-dark(#f3f7f5,#111815);--ae-paper:light-dark(#ffffff,#1a2420);--ae-ink:light-dark(#193b30,#edf5ef);--ae-muted:light-dark(#53685e,#b4c8bc);--ae-soft:light-dark(#e7eeea,#2c3931);--ae-line:light-dark(#d6e1da,#405146);--ae-green:light-dark(#176d51,#85d9af);--ae-on:light-dark(#ffffff,#122b1e);--ae-good:light-dark(#eaf5ed,#233c2c);--ae-radius:20px;font:16px/1.5 Arial,sans-serif;color:var(--ae-ink);text-align:left;background:var(--ae-bg);border-radius:22px;overflow:clip;isolation:isolate}
+#aprender-app *{box-sizing:border-box;font-family:inherit}
+#aprender-app h1,#aprender-app h2,#aprender-app h3,#aprender-app p{margin:0;color:inherit}
+#aprender-app h1{font-size:28px;line-height:1.22;font-weight:600;letter-spacing:-.02em}
+#aprender-app h2{font-size:20px;line-height:1.35;font-weight:600}
+#aprender-app h3{font-size:17px;line-height:1.35;font-weight:600}
+#aprender-app button,#aprender-app input,#aprender-app select,#aprender-app textarea{font:inherit;color:inherit}
+#aprender-app button{max-width:100%}
+#aprender-app button:disabled{opacity:.62}
+#aprender-app .ae-i{width:22px;height:22px;display:inline-flex;flex:none;align-items:center;justify-content:center;color:inherit}
+#aprender-app .ae-i svg.lucide{width:100%!important;height:100%!important;stroke-width:1.8}
+#aprender-app .ae-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 22px;border-bottom:1px solid var(--ae-line);font-size:13px;color:var(--ae-muted)}
+#aprender-app .ae-tools label{display:flex;align-items:center;gap:8px}
+#aprender-app select{background:var(--ae-paper);border:1px solid var(--ae-line);border-radius:9px;min-height:42px;padding:6px 10px}
+#aprender-app .ae-tools-actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+#aprender-app .ae-tools button{font-size:13px;padding:6px 10px;min-height:42px}
+#aprender-app .ae-head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 28px}
+#aprender-app .ae-brand{display:flex;align-items:center;gap:10px;font-size:18px;font-weight:600}
+#aprender-app .ae-brand .ae-i{width:30px;height:30px;color:var(--ae-green)}
+#aprender-app .ae-profile{font-size:14px;color:var(--ae-muted)}
+#aprender-app .ae-head-actions{display:flex;align-items:center;gap:18px}
+#aprender-app .ae-points{border:0;background:var(--ae-soft);border-radius:12px;padding:10px 14px;display:flex;align-items:center;gap:8px;min-height:44px;font-size:15px;font-variant-numeric:tabular-nums}
+#aprender-app .ae-nav{display:flex;gap:8px;max-width:868px;margin:0 auto;padding:0 24px}
+#aprender-app .ae-nav button{display:flex;justify-content:center;align-items:center;gap:9px;background:transparent;border:0;padding:11px 18px;min-height:46px;border-radius:12px;font-size:15px}
+#aprender-app .ae-nav button[aria-current=page]{background:var(--ae-soft);font-weight:600}
+#aprender-app .ae-main{max-width:868px;margin:0 auto;padding:34px 24px 38px;min-width:0}
+#aprender-app .ae-title{margin-bottom:24px}
+#aprender-app .ae-title p{margin-top:8px;color:var(--ae-muted);font-size:15px}
+#aprender-app .ae-panel{padding:24px;background:var(--ae-paper);border-radius:var(--ae-radius);min-width:0}
+#aprender-app .ae-btn{border:0;border-radius:12px;min-height:48px;background:var(--ae-green);color:var(--ae-on);padding:11px 18px;display:inline-flex;align-items:center;justify-content:center;gap:9px;font-weight:600;text-decoration:none}
+#aprender-app .ae-secondary{background:var(--ae-soft);color:var(--ae-ink);font-weight:400}
+#aprender-app .ae-plain{background:transparent;color:var(--ae-ink);font-weight:400;padding:8px 0}
+#aprender-app .ae-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:20px}
+#aprender-app .ae-label{display:block;font-size:15px;font-weight:600;margin-bottom:10px}
+#aprender-app textarea{width:100%;min-height:104px;resize:vertical;background:var(--ae-paper);border:1px solid var(--ae-line);border-radius:14px;padding:14px;font-size:16px;line-height:1.5}
+#aprender-app .ae-composer-bottom{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:14px}
+#aprender-app .ae-small{font-size:14px;color:var(--ae-muted)}
+#aprender-app .ae-examples{display:flex;gap:10px 18px;flex-wrap:wrap;margin-top:18px}
+#aprender-app .ae-examples button{border:0;background:transparent;display:flex;align-items:center;gap:7px;padding:6px 0;min-height:44px;color:var(--ae-muted);font-size:14px;text-align:left}
+#aprender-app .ae-history{margin-top:20px;color:var(--ae-muted);font-size:14px}
+#aprender-app summary{min-height:44px;padding:10px 0;color:var(--ae-ink)}
+#aprender-app .ae-query{padding:14px 18px;margin-bottom:18px;background:var(--ae-soft);border-radius:16px;font-size:16px;overflow-wrap:anywhere}
+#aprender-app .ae-section{margin-top:22px}
+#aprender-app .ae-section:first-child{margin-top:0}
+#aprender-app .ae-section-head{display:flex;gap:10px;align-items:center;margin-bottom:10px}
+#aprender-app .ae-section-head .ae-i{color:var(--ae-green)}
+#aprender-app .ae-answer p{max-width:66ch}
+#aprender-app .ae-animals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
+#aprender-app .ae-animal{display:flex;align-items:center;gap:10px;background:var(--ae-soft);padding:13px;border-radius:12px;font-size:15px}
+#aprender-app .ae-animal .ae-i{width:30px;height:30px;color:var(--ae-green)}
+#aprender-app .ae-note{font-size:14px;color:var(--ae-muted);margin-top:14px}
+#aprender-app .ae-chat-follow{margin-top:20px;border-top:1px solid var(--ae-line);padding-top:18px}
+#aprender-app .ae-chat-follow .ae-examples{margin-top:8px}
+#aprender-app .ae-response-form{margin-top:20px}
+#aprender-app .ae-response-form textarea{min-height:76px}
+#aprender-app .ae-reminder{margin-top:22px;display:flex;align-items:center;gap:12px;color:var(--ae-muted);font-size:14px}
+#aprender-app .ae-reminder .ae-i{color:var(--ae-green)}
+#aprender-app .ae-notice{max-width:820px;margin:12px auto 0;padding:20px 24px;background:var(--ae-soft);border-radius:16px;display:flex;gap:14px;align-items:flex-start}
+#aprender-app .ae-notice>.ae-i{color:var(--ae-green)}
+#aprender-app .ae-notice-body{flex:1;min-width:0}
+#aprender-app .ae-notice p{margin-top:5px;font-size:14px;color:var(--ae-muted)}
+#aprender-app .ae-icon-button{border:0;background:transparent;padding:0;min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center}
+#aprender-app .ae-topics{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+#aprender-app .ae-topic{background:var(--ae-soft);padding:6px 10px;border-radius:8px;font-size:14px}
+#aprender-app .ae-empty{padding:12px 0}
+#aprender-app .ae-empty>.ae-i{width:48px;height:48px;color:var(--ae-green);margin-bottom:18px}
+#aprender-app .ae-empty p{margin-top:10px;color:var(--ae-muted)}
+#aprender-app .ae-quiz-meta{display:flex;justify-content:space-between;gap:16px;color:var(--ae-muted);font-size:14px;margin-bottom:16px}
+#aprender-app .ae-track{height:7px;background:var(--ae-soft);border-radius:8px;overflow:hidden;margin-bottom:24px}
+#aprender-app .ae-track span{display:block;height:100%;background:var(--ae-green);transition:width .2s}
+#aprender-app .ae-options{display:grid;gap:12px;margin-top:22px}
+#aprender-app .ae-option{border:1px solid var(--ae-line);border-radius:12px;background:var(--ae-paper);text-align:left;padding:14px 16px;min-height:52px;display:flex;gap:12px;align-items:center}
+#aprender-app .ae-option[aria-pressed=true]{border:2px solid var(--ae-green);background:var(--ae-good);padding:13px 15px}
+#aprender-app .ae-option b{font-weight:400;flex:1}
+#aprender-app .ae-feedback{margin-top:20px;padding:16px;border-radius:12px;background:var(--ae-soft);display:flex;align-items:flex-start;gap:12px}
+#aprender-app .ae-feedback.good{background:var(--ae-good)}
+#aprender-app .ae-feedback p{margin-top:4px;font-size:15px}
+#aprender-app .ae-win{display:flex;align-items:center;gap:18px;margin-bottom:22px}
+#aprender-app .ae-win>.ae-i{width:64px;height:64px;color:var(--ae-green)}
+#aprender-app .ae-win-value{font-size:28px;line-height:1.25;font-variant-numeric:tabular-nums}
+#aprender-app .ae-row{display:flex;align-items:center;gap:12px;padding:16px 0;border-bottom:1px solid var(--ae-line)}
+#aprender-app .ae-row:last-child{border-bottom:0}
+#aprender-app .ae-row-body{flex:1;min-width:0}
+#aprender-app .ae-row p{font-size:14px;color:var(--ae-muted);margin-top:4px}
+#aprender-app .ae-qr{display:flex;align-items:center;flex-direction:column;gap:12px;padding:24px;background:var(--ae-soft);border-radius:14px;margin-top:20px}
+#aprender-app .ae-qr>.ae-i{width:100px;height:100px}
+#aprender-app .ae-teacher-title{margin-bottom:8px}
+#aprender-app .ae-report-summary{font-size:17px;margin:0 0 22px}
+#aprender-app .ae-report-row{display:grid;grid-template-columns:1.6fr 1fr 1fr 80px;gap:16px;padding:18px 0;border-bottom:1px solid var(--ae-line);align-items:center;font-size:15px}
+#aprender-app .ae-report-row:last-child{border-bottom:0}
+#aprender-app .ae-report-row p{font-size:13px;color:var(--ae-muted);margin-top:3px}
+#aprender-app .ae-report-header{font-size:13px;color:var(--ae-muted);padding:10px 0}
+#aprender-app .ae-report-row .ae-track{margin:8px 0 0;height:6px}
+#aprender-app .ae-report-row .ae-score{text-align:right;font-variant-numeric:tabular-nums}
+#aprender-app .ae-config{margin-top:24px}
+#aprender-app .ae-fields{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:14px}
+#aprender-app .ae-fields label{display:grid;gap:7px;font-size:14px}
+#aprender-app .ae-family-list{margin-top:18px}
+#aprender-app .ae-demo{padding:12px 22px;border-top:1px solid var(--ae-line);font-size:12px;color:var(--ae-muted);text-align:center}
+@media(max-width:600px){#aprender-app{border-radius:16px}#aprender-app .ae-tools{padding:10px 14px;align-items:flex-start}#aprender-app .ae-tools>span{padding-top:10px;max-width:78px}#aprender-app .ae-tools-actions{justify-content:flex-end;gap:4px}#aprender-app .ae-tools label>span{display:none}#aprender-app .ae-tools button{font-size:12px}#aprender-app .ae-head{padding:18px 16px;gap:8px}#aprender-app .ae-brand{font-size:15px;gap:7px}#aprender-app .ae-brand .ae-i{width:24px;height:24px}#aprender-app .ae-profile{display:none}#aprender-app .ae-head-actions{gap:0}#aprender-app .ae-points{font-size:14px;padding:9px 10px;gap:6px}#aprender-app .ae-main{padding:28px 16px}#aprender-app h1{font-size:25px}#aprender-app .ae-nav{padding:0 16px}#aprender-app .ae-nav button{flex:1;padding:10px 12px}#aprender-app .ae-panel{padding:20px}#aprender-app .ae-composer-bottom{align-items:stretch;flex-direction:column;gap:12px}#aprender-app .ae-composer-bottom .ae-btn{width:100%}#aprender-app .ae-animals{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}#aprender-app .ae-animal{padding:10px;font-size:14px;gap:7px}#aprender-app .ae-animal .ae-i{width:27px;height:27px}#aprender-app .ae-notice{margin:10px 16px 0;padding:16px;gap:10px}#aprender-app .ae-notice .ae-actions{margin-top:12px}#aprender-app .ae-notice .ae-icon-button{min-width:26px}#aprender-app .ae-report-header{display:none}#aprender-app .ae-report-row{grid-template-columns:1fr 1fr;gap:12px}#aprender-app .ae-report-row>div:first-child{grid-column:span 2}#aprender-app .ae-report-row .ae-score{text-align:left}#aprender-app .ae-fields{grid-template-columns:1fr}#aprender-app .ae-row{flex-wrap:wrap}#aprender-app .ae-row .ae-btn{margin-left:34px}#aprender-app .ae-actions .ae-btn{flex:1}#aprender-app .ae-demo{font-size:12px;text-align:left}}
+@media(max-width:600px){#aprender-app .ae-tools{padding-inline:16px}}
+@media(prefers-reduced-motion:reduce){#aprender-app *{transition:none!important}}
+
+html{color-scheme:light dark}body{margin:0;background:light-dark(#f3f7f5,#111815);font-family:Arial,sans-serif}.skip-link{position:absolute;left:16px;top:-80px;padding:12px;background:light-dark(#fff,#1a2420);color:light-dark(#193b30,#edf5ef);z-index:20}.skip-link:focus{top:12px}#aprender-app{border-radius:0;min-height:100svh;display:flex;flex-direction:column}#aprender-app .ae-main{width:100%;flex:1}#aprender-app .ae-demo{display:flex;align-items:center;justify-content:center;gap:8px 18px;flex-wrap:wrap;font-size:13px}#aprender-app .ae-demo button{border:0;background:transparent;color:var(--ae-ink);padding:10px;min-height:44px;text-decoration:underline}#aprender-app dialog{max-width:min(540px,calc(100% - 32px));padding:28px;border:1px solid var(--ae-line);border-radius:20px;background:var(--ae-paper);color:var(--ae-ink)}#aprender-app dialog p{margin-top:16px}#aprender-app dialog::backdrop{background:rgba(0,0,0,.4)}#aprender-app button,#aprender-app select,#aprender-app summary{cursor:pointer}#aprender-app button:disabled{cursor:default}#aprender-app :focus-visible{outline:3px solid var(--ae-green);outline-offset:4px}#aprender-app .ae-institution{display:grid;gap:8px;margin-top:16px;font-size:14px}#aprender-app input[type=text]{width:100%;padding:12px;border:1px solid var(--ae-line);background:var(--ae-paper);border-radius:10px;color:var(--ae-ink);min-height:46px}#aprender-app input[type=checkbox]{min-width:22px;min-height:22px;accent-color:var(--ae-green)}

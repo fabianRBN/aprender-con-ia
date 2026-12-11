@@ -1,0 +1,16 @@
+{
+  "name": "aprender-con-ia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Demostración del asistente escolar y el repaso de lo consultado",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "test": "node --test tests/model.test.mjs tests/build.test.mjs",
+    "test:e2e": "playwright test",
+    "check": "npm run build && npm test && npm run test:e2e"
+  },
+  "devDependencies": { "@playwright/test": "1.66.0" }
+}

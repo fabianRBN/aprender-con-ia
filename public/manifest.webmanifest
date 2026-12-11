@@ -1,0 +1,13 @@
+{
+  "id": "./",
+  "name": "Aprender con IA — Asistente escolar",
+  "short_name": "Aprender con IA",
+  "lang": "es",
+  "description": "Demostración de consultas escolares, repaso y puntos. Respuestas preparadas, sin IA real.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f7f5",
+  "theme_color": "#176d51",
+  "icons": [{ "src": "./assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
