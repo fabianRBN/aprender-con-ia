@@ -19,6 +19,10 @@ La experiencia comienza con una pregunta del alumno. Muestra primero una explica
 
 Las vistas son partes de una misma demostración local. El selector de actor **no es autenticación**, no existen cuentas privadas ni sincronización entre teléfonos o aulas. No usar esta entrega como registro escolar con datos reales.
 
+## Pantallas de la aplicación
+
+[Preguntar](docs/screenshots/preguntar.png), [explicación y respuesta](docs/screenshots/respuesta.png), [repaso](docs/screenshots/trivia.png) y [reporte docente](docs/screenshots/docente.png).
+
 ## Ejecutar localmente
 
 Requisitos: Node.js 22 o posterior y npm.
